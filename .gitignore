@@ -1,0 +1,15 @@
+# Python virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editor settings and local server files
+.vscode/
+
+# Environment and local configuration
+.env
+.env.*
+
+# OS-generated files
+.DS_Store
+Thumbs.db
